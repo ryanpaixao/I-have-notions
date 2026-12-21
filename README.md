@@ -75,7 +75,7 @@ The app expects the database's title property to be called `Nome`, a select prop
 
 ## What I'd do differently
 
-- **Test the data layer.** The hardest part was working out the shape of the data that different Notion endpoints return; the documentation was missing or out of date in places. I worked it out by trial and error. Today I'd save real API responses as fixtures and write unit tests for the formatting functions in `backend/utils/`, so the expected shape is written down and a change in Notion's API fails a test instead of breaking the page.
+- **Test the data layer.** The hardest part was working out the shape of the data that different Notion endpoints return; the documentation was missing or out of date in places. When I came back to the project, I saved trimmed API responses as fixtures and wrote unit tests for the formatting functions. The tests immediately caught a crash on untitled pages.
 - **Render more block types.** Only paragraph blocks are shown right now; headings, lists and toggles are skipped.
 - **Make it reusable.** Property names like `Nome` and `Hierarquia` and the E1–E9 types are hard-coded for one database. Moving them into configuration would let the same app serve other Notion knowledge bases.
 
