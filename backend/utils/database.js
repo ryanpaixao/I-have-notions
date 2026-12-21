@@ -33,7 +33,7 @@ export const groupByType = (results) => {
     results.forEach((page) => {
       const title = page.properties.Nome?.title?.[0]?.plain_text;
 
-      if (title.includes(type)) {
+      if (title?.includes(type)) {
         const pageData = {
           id: page.id,
           title
