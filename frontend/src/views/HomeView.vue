@@ -12,7 +12,8 @@ const theme = useTheme();
     <div class="home-view-container">
       <v-col>
         <div class="home-image-container">
-          <v-img width="300px" aspect-ratio="16/9" cover :src="theme.global.current.value.dark ? enneagramLight : enneagramDark" />
+          <v-img width="300px" aspect-ratio="16/9" cover
+            :src="theme.global.current.value.dark ? enneagramDark : enneagramLight" />
         </div>
       </v-col>
     </div>
